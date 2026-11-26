@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>روابط التواصل</title>
+  <style>
+    *{box-sizing:border-box}
+    body{
+      margin:0; min-height:100vh; display:grid; place-items:center;
+      padding:24px; font-family:Tahoma,Arial,sans-serif; color:#fff;
+      background:radial-gradient(circle at top right,#263b63 0,#101827 48%,#080d17 100%);
+    }
+    .card{
+      width:min(100%,430px); padding:34px 26px; text-align:center;
+      background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.13);
+      border-radius:26px; box-shadow:0 20px 60px #0006; backdrop-filter:blur(12px);
+    }
+    .avatar{
+      width:86px;height:86px;margin:0 auto 18px;border-radius:50%;
+      display:grid;place-items:center;font-size:36px;font-weight:bold;
+      color:#101827;background:linear-gradient(135deg,#fff,#9db9e8);
+    }
+    h1{font-size:27px;margin:0 0 10px}
+    p{color:#c5cede;line-height:1.8;margin:0 0 26px}
+    a{
+      display:flex;align-items:center;justify-content:center;gap:12px;
+      width:100%;padding:16px;margin:13px 0;border-radius:15px;
+      color:white;text-decoration:none;font-size:18px;font-weight:bold;
+      transition:transform .2s,filter .2s;
+    }
+    a:hover{transform:translateY(-3px);filter:brightness(1.12)}
+    .tiktok{background:#171717;border:1px solid #444}
+    .facebook{background:#1877f2}
+    .symbol{font-size:23px}
+    footer{font-size:12px;color:#8995aa;margin-top:24px}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="avatar">م</div>
+    <h1>روابط التواصل</h1>
+    <p>تابعنا على منصات التواصل الاجتماعي من خلال الروابط التالية</p>
+    <a class="tiktok" href="https://www.tiktok.com/@mreldeeb20" target="_blank" rel="noopener noreferrer">
+      <span class="symbol">♪</span> تابعنا على TikTok
+    </a>
+    <a class="facebook" href="https://www.facebook.com/share/1NCiQsU2Lq/" target="_blank" rel="noopener noreferrer">
+      <span class="symbol">f</span> تابعنا على Facebook
+    </a>
+    <footer>يسعدنا متابعتكم ❤️</footer>
+  </main>
+</body>
+</html>
